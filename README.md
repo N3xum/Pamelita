@@ -1,3 +1,3 @@
 # Pamelita
 pamelita web site
-autor: peter camacho
+autor: peter camacho cardozo
